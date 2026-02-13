@@ -64,24 +64,24 @@ export const services: Service[] = [
   { id: "wh6", name: "Neck Wax", price: 189, duration: 15, category: "waxing-honey", description: "Professional neck waxing" },
   { id: "wh7", name: "Full Face Wax", price: 399, duration: 30, category: "waxing-honey", description: "Complete face waxing for silky smooth skin" },
   { id: "wh8", name: "Full Hand Wax (Honey)", price: 259, duration: 25, category: "waxing-honey", description: "Full arm waxing with honey wax" },
-  { id: "wh9", name: "Full Leg Wax (Honey)", price: 299, duration: 30, category: "waxing-honey", description: "Full leg waxing with honey wax" },
-  { id: "wh10", name: "Half Leg Wax (Honey)", price: 219, duration: 20, category: "waxing-honey", description: "Half leg waxing with honey wax" },
-  { id: "wh11", name: "Underarms Wax (Honey)", price: 49, duration: 10, category: "waxing-honey", description: "Quick underarm waxing" },
-  { id: "wh12", name: "Full Body Wax (Honey)", price: 999, duration: 90, category: "waxing-honey", description: "Complete body waxing with premium honey wax" },
+  { id: "wh9", name: "Full Leg Wax (Honey)", price: 700, duration: 30, category: "waxing-honey", description: "Full leg waxing with honey wax" },
+  { id: "wh10", name: "Half Leg Wax (Honey)", price: 350, duration: 20, category: "waxing-honey", description: "Half leg waxing with honey wax" },
+  { id: "wh11", name: "Underarms Wax (Honey)", price: 100, duration: 10, category: "waxing-honey", description: "Quick underarm waxing" },
+  { id: "wh12", name: "Full Body Wax (Honey)", price: 1500, duration: 90, category: "waxing-honey", description: "Complete body waxing with premium honey wax" },
 
   // Waxing - Rica
-  { id: "wr1", name: "Full Hand Wax (Rica)", price: 415, duration: 25, category: "waxing-rica", description: "Full arm waxing with premium Rica wax" },
-  { id: "wr2", name: "Full Leg Wax (Rica)", price: 489, duration: 30, category: "waxing-rica", description: "Full leg waxing with Rica wax" },
-  { id: "wr3", name: "Half Leg Wax (Rica)", price: 319, duration: 20, category: "waxing-rica", description: "Half leg waxing with Rica wax" },
-  { id: "wr4", name: "Underarms (Rica)", price: 99, duration: 10, category: "waxing-rica", description: "Underarm waxing with Rica" },
+  { id: "wr1", name: "Full Hand Wax (Rica)", price: 500, duration: 25, category: "waxing-rica", description: "Full arm waxing with premium Rica wax" },
+  { id: "wr2", name: "Full Leg Wax (Rica)", price: 799, duration: 30, category: "waxing-rica", description: "Full leg waxing with Rica wax" },
+  { id: "wr3", name: "Half Leg Wax (Rica)", price: 400, duration: 20, category: "waxing-rica", description: "Half leg waxing with Rica wax" },
+  { id: "wr4", name: "Underarms (Rica)", price: 200, duration: 10, category: "waxing-rica", description: "Underarm waxing with Rica" },
   { id: "wr5", name: "Full Body Wax (Rica)", price: 1599, duration: 120, category: "waxing-rica", description: "Complete body waxing with premium Rica wax" },
 
   // Waxing - Roll-on
   { id: "wo1", name: "Full Hand Wax (Roll-on)", price: 499, duration: 25, category: "waxing-rollon", description: "Full arm waxing with roll-on wax" },
-  { id: "wo2", name: "Full Leg Wax (Roll-on)", price: 505, duration: 30, category: "waxing-rollon", description: "Full leg waxing with roll-on wax" },
-  { id: "wo3", name: "Half Leg Wax (Roll-on)", price: 415, duration: 20, category: "waxing-rollon", description: "Half leg waxing with roll-on wax" },
-  { id: "wo4", name: "Underarms (Roll-on)", price: 99, duration: 10, category: "waxing-rollon", description: "Underarm waxing with roll-on" },
-  { id: "wo5", name: "Full Body Wax (Roll-on)", price: 1496, duration: 120, category: "waxing-rollon", description: "Complete body waxing with roll-on wax" },
+  { id: "wo2", name: "Full Leg Wax (Roll-on)", price: 999, duration: 30, category: "waxing-rollon", description: "Full leg waxing with roll-on wax" },
+  { id: "wo3", name: "Half Leg Wax (Roll-on)", price: 550, duration: 20, category: "waxing-rollon", description: "Half leg waxing with roll-on wax" },
+  { id: "wo4", name: "Underarms (Roll-on)", price: 199, duration: 10, category: "waxing-rollon", description: "Underarm waxing with roll-on" },
+  { id: "wo5", name: "Full Body Wax (Roll-on)", price: 2499, duration: 120, category: "waxing-rollon", description: "Complete body waxing with roll-on wax" },
 
   // Bikini
   { id: "wb1", name: "Bikini Wax (Honey)", price: 999, duration: 30, category: "waxing-bikini", description: "Bikini waxing with honey wax" },

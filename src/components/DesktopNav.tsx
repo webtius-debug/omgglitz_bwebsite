@@ -12,7 +12,8 @@ const DesktopNav = () => {
 
   return (
     <header className="hidden md:flex items-center justify-between px-8 h-16 bg-card border-b border-border sticky top-0 z-50">
-      <NavLink to="/" className="font-display text-2xl font-bold text-gradient">
+      <NavLink to="/" className="flex items-center gap-2 font-display text-2xl font-bold text-gradient">
+        <img src="/logo.jpeg" alt="OMGGlitz Logo" className="w-9 h-9 rounded-full object-cover border-2 border-primary/30" />
         OMGGlitz
       </NavLink>
       <nav className="flex items-center gap-6">

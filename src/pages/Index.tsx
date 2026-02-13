@@ -46,11 +46,14 @@ const Index = () => {
       {/* Header - mobile only */}
       <div className="md:hidden gradient-hero px-4 pt-4 pb-6 rounded-b-3xl">
         <div className="flex items-center justify-between mb-4">
-          <div>
-            <h1 className="font-display text-xl font-bold text-primary-foreground">OMGGlitz</h1>
-            <div className="flex items-center gap-1 text-primary-foreground/80 text-xs mt-0.5">
-              <MapPin className="w-3 h-3" />
-              <span>Uttarahalli, Bengaluru</span>
+          <div className="flex items-center gap-2.5">
+            <img src="/logo.jpeg" alt="OMGGlitz Logo" className="w-10 h-10 rounded-full object-cover border-2 border-primary-foreground/30" />
+            <div>
+              <h1 className="font-display text-xl font-bold text-primary-foreground">OMGGlitz</h1>
+              <div className="flex items-center gap-1 text-primary-foreground/80 text-xs mt-0.5">
+                <MapPin className="w-3 h-3" />
+                <span>Uttarahalli, Bengaluru</span>
+              </div>
             </div>
           </div>
           <div className="flex items-center gap-2">
