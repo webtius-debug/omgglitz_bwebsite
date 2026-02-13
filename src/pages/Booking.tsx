@@ -202,10 +202,10 @@ const Booking = () => {
                 </div>
               </div>
 
-              {/* Delivery charge info note */}
+              {/* Travel charge info note */}
               <div className="mt-4 bg-accent/50 border border-border rounded-xl p-4">
                 <p className="text-xs font-semibold text-foreground flex items-center gap-1.5 mb-1">
-                  <AlertTriangle className="w-3.5 h-3.5 text-primary" /> Important: Delivery Charge
+                  <AlertTriangle className="w-3.5 h-3.5 text-primary" /> Important: Travel Charge
                 </p>
                 <ul className="text-xs text-muted-foreground leading-relaxed space-y-0.5 list-disc pl-4">
                   <li>Within 5 km — <strong>Free</strong></li>
@@ -214,7 +214,7 @@ const Booking = () => {
                   <li>Every additional 5 km — +₹100</li>
                 </ul>
                 <p className="text-[11px] text-muted-foreground mt-2 italic">
-                  Delivery charges will be confirmed by the team on WhatsApp based on your location.
+                  Travel charges will be confirmed by the team on WhatsApp based on your location.
                 </p>
               </div>
 
@@ -270,7 +270,7 @@ const Booking = () => {
                         <span className="font-bold text-lg text-foreground">₹{totalPrice}</span>
                       </div>
                       <p className="text-[11px] text-muted-foreground mt-1 italic">
-                        * Delivery charges (if any) will be confirmed on WhatsApp
+                        * Travel charges (if any) will be confirmed on WhatsApp
                       </p>
                     </div>
                   </div>
