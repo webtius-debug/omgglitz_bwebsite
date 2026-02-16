@@ -1,5 +1,15 @@
 // Maps each service ID to its real picture from /pictures/services/
 export const serviceImages: Record<string, string> = {
+  // Hair Services
+  h1: "/pictures/services/straight_haircut.png",
+  h2: "/pictures/services/u_cut_haircut.png",
+  h3: "/pictures/services/v_cut_haircut.png",
+  h4: "/pictures/services/layer_feather_cut.png",
+  h5: "/pictures/services/butterfly_haircut.png",
+  h6: "/pictures/services/kids_haircut.png",
+  h7: "/pictures/services/hair_spa.png",
+  h8: "/pictures/services/keratin_treatment.png",
+
   // Threading
   t1: "/pictures/services/threading.png",
   t2: "/pictures/services/upperlip_threading.png",
@@ -67,6 +77,7 @@ export const serviceImages: Record<string, string> = {
 
 // Fallback: category-level images (first service image per category)
 export const categoryFallbackImages: Record<string, string> = {
+  hair: "/pictures/services/straight_haircut.png",
   threading: "/pictures/services/threading.png",
   "waxing-honey": "/pictures/services/full_hand_wax_honey.png",
   "waxing-rica": "/pictures/services/full_hand_wax_rica.png",

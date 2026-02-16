@@ -19,7 +19,8 @@ export type ServiceCategory =
   | "bleach-detan"
   | "cleanup"
   | "facial"
-  | "mani-pedi";
+  | "mani-pedi"
+  | "hair";
 
 export interface CategoryInfo {
   id: ServiceCategory;
@@ -28,6 +29,7 @@ export interface CategoryInfo {
 }
 
 export const categoryGroups = [
+  { id: "hair", label: "Hair Services", group: "Hair" },
   { id: "threading", label: "Threading", group: "Hair Removal" },
   { id: "waxing-honey", label: "Honey Wax", group: "Waxing" },
   { id: "waxing-rica", label: "Rica Wax", group: "Waxing" },
@@ -40,15 +42,26 @@ export const categoryGroups = [
 ] as const;
 
 export const homeCategories = [
+  { id: "hair", label: "Hair", imageKey: "hair" },
   { id: "waxing", label: "Waxing", imageKey: "waxing" },
   { id: "facial", label: "Facials", imageKey: "skin" },
   { id: "mani-pedi", label: "Mani-Pedi", imageKey: "mani-pedi" },
   { id: "cleanup", label: "Cleanup", imageKey: "makeup" },
-  { id: "threading", label: "Threading", imageKey: "hair" },
+  { id: "threading", label: "Threading", imageKey: "bridal" },
   { id: "bleach-detan", label: "Bleach", imageKey: "spa" },
 ];
 
 export const services: Service[] = [
+  // Hair Services
+  { id: "h1", name: "Haircut – Straight Cut", price: 300, duration: 30, category: "hair", description: "Clean, even-length haircut for a neat and classic look." },
+  { id: "h2", name: "Haircut – U Cut", price: 500, duration: 40, category: "hair", description: "Soft U-shaped finish for natural movement and volume." },
+  { id: "h3", name: "Haircut – V Cut", price: 500, duration: 40, category: "hair", description: "Sharp V-shaped back styling for a defined, stylish appearance." },
+  { id: "h4", name: "Layer / Feather Cut", price: 600, duration: 45, category: "hair", description: "Layered haircut adding texture and bounce. Final pricing depends on hair length." },
+  { id: "h5", name: "Butterfly Haircut", price: 800, duration: 50, category: "hair", description: "Modern layered style designed for volume and flow. Final pricing depends on hair length." },
+  { id: "h6", name: "Kids Haircut", price: 200, duration: 20, category: "hair", description: "Comfortable and quick haircut for children. Pricing depends on style and detailing." },
+  { id: "h7", name: "Hair Spa", price: 600, duration: 60, category: "hair", description: "Deep nourishment treatment for smoothness, shine, and scalp care. Pricing varies based on hair length." },
+  { id: "h8", name: "Keratin Treatment", price: 3000, duration: 120, category: "hair", description: "Professional keratin smoothing treatment for frizz-free, manageable hair. Pricing varies based on hair length and thickness." },
+
   // Threading
   { id: "t1", name: "Threading", price: 30, duration: 10, category: "threading", description: "Professional eyebrow threading for perfect shape" },
   { id: "t2", name: "Upper Lip Threading", price: 30, duration: 5, category: "threading", description: "Quick and clean upper lip threading" },

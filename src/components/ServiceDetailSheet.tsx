@@ -56,6 +56,11 @@ const serviceDetails: Record<ServiceCategory, { benefits: string[]; process: str
     process: "Includes nail shaping, cuticle care, exfoliation, massage, and polish application.",
     aftercare: "Allow polish to dry completely. Apply cuticle oil daily."
   },
+  "hair": {
+    benefits: ["Professional styling", "Healthy hair maintenance", "Boosts confidence", "Long-lasting results"],
+    process: "Our trained stylists assess your hair type and desired look before cutting and styling.",
+    aftercare: "Use recommended shampoo and conditioner. Avoid heat styling for 24 hours after treatment."
+  },
 };
 
 interface Props {
